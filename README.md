@@ -1,0 +1,2 @@
+# PYTHON WEEK 2 PROJECT
+## This is a Zindua School Week 2 project. It is a python scraper that collects data from https://books.toscrape.com/ and converts prices to Kenya Shillings. The output is in a csv file
